@@ -2,66 +2,224 @@
 <html lang="fr">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ASHI Plomberie | Plombier à Bruxelles</title>
-<meta name="description" content="ASHI Plomberie : services de plomberie et chauffage à Bruxelles, Anderlecht, Uccle, Forest et environs.">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="ASHI PLOMBERIE - Plombier professionnel à Bruxelles et environs. Plomberie, chauffage et dépannage.">
+<title>ASHI PLOMBERIE | Bruxelles</title>
+
 <style>
-body{margin:0;font-family:Arial,sans-serif;color:#172638;background:#f5f8fc}
-header{background:#102b46;color:white;padding:25px 7%;display:flex;justify-content:space-between;align-items:center}
-.logo{font-size:25px;font-weight:bold;color:#55c7ef}
-nav a{color:white;margin:8px;text-decoration:none}
-.hero{padding:75px 8%;background:#163b5a;color:white}
-.hero h1{font-size:38px;max-width:650px}
-.hero p{font-size:19px;line-height:1.6}
-.btn{display:inline-block;background:#20a9d2;color:white;padding:14px 22px;border-radius:7px;text-decoration:none;font-weight:bold}
-section{padding:45px 8%}
-h2{color:#163b5a}
-.services{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px}
-.item{background:white;padding:23px;border-radius:12px;box-shadow:0 3px 15px #0001}
-footer{background:#102b46;color:white;padding:30px;text-align:center}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Arial,sans-serif;color:#243447;background:#f5f8fc}
+header{background:#102b46;color:white;padding:18px 6%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:15px}
+.logo{font-size:23px;font-weight:bold}
+nav{display:flex;gap:15px;align-items:center;flex-wrap:wrap}
+nav a{color:white;text-decoration:none;font-weight:bold}
+.lang{background:#163b5a;color:white;border:1px solid white;padding:9px;border-radius:7px;cursor:pointer}
+.hero{background:linear-gradient(120deg,#163b5a,#286b91);color:white;padding:75px 8%}
+.hero h1{font-size:38px;max-width:650px;line-height:1.2}
+.hero p{font-size:19px;line-height:1.7;max-width:650px}
+.btn{display:inline-block;background:#24bfc0;color:#092b40;padding:15px 22px;border-radius:8px;text-decoration:none;font-weight:bold;border:0;cursor:pointer;margin:8px 5px 8px 0}
+.btn:hover{opacity:.85}
+section{padding:55px 7%}
+h2{color:#163b5a;font-size:30px}
+.intro{text-align:center}
+.services{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px}
+.card{background:white;border-radius:12px;overflow:hidden;box-shadow:0 3px 15px #0001}
+.card img{width:100%;height:190px;object-fit:cover}
+.card h3,.card p{padding:0 17px}
+.card p{line-height:1.6;color:#526170;padding-bottom:12px}
+.zones{background:#e8f1f8;text-align:center;line-height:2}
+.contact{background:#102b46;color:white}
+.contact h2{color:white}
+form{max-width:600px;background:white;color:#243447;padding:25px;border-radius:12px;margin:20px auto}
+input,select,textarea{width:100%;padding:14px;margin:8px 0 15px;border:1px solid #ccd5df;border-radius:7px;font-size:16px}
+textarea{min-height:110px}
+label{font-weight:bold}
+footer{text-align:center;padding:25px;background:#091d30;color:white}
+.floating{position:fixed;bottom:18px;right:15px;background:#20c765;color:white;border-radius:40px;padding:15px 19px;text-decoration:none;font-weight:bold;box-shadow:0 3px 12px #0004}
+@media(max-width:600px){
+header{justify-content:center;text-align:center}
+nav{justify-content:center}
+.hero{padding:55px 7%}
+.hero h1{font-size:31px}
+section{padding:42px 6%}
+}
 </style>
 </head>
+
 <body>
+
 <header>
 <div class="logo">ASHI PLOMBERIE</div>
-<nav><a href="#services">Services</a><a href="#zones">Zones</a><a href="#contact">Contact</a></nav>
+<nav>
+<a href="#services" data-fr="Services" data-nl="Diensten">Services</a>
+<a href="#zones" data-fr="Zones" data-nl="Regio's">Zones</a>
+<a href="#contact" data-fr="Contact" data-nl="Contact">Contact</a>
+<button class="lang" onclick="switchLang()">NL / FR</button>
+</nav>
 </header>
 
 <div class="hero">
-<h1>Votre plombier à Bruxelles et dans les environs</h1>
-<p>ASHI Plomberie vous accompagne pour vos travaux de plomberie et de chauffage. Un service professionnel et une attention particulière à vos besoins.</p>
-<a class="btn" href="#contact">Demander un devis</a>
+<h1 data-fr="Votre plombier à Bruxelles et dans les environs"
+data-nl="Uw loodgieter in Brussel en omgeving">
+Votre plombier à Bruxelles et dans les environs</h1>
+
+<p data-fr="ASHI Plomberie vous accompagne pour vos travaux de plomberie et de chauffage. Un service professionnel et une attention particulière à vos besoins."
+data-nl="ASHI Loodgieterij helpt u met al uw loodgieters- en verwarmingswerken. Professionele service met aandacht voor uw behoeften.">
+ASHI Plomberie vous accompagne pour vos travaux de plomberie et de chauffage. Un service professionnel et une attention particulière à vos besoins.
+</p>
+
+<a class="btn" href="#contact"
+data-fr="Demander un devis"
+data-nl="Offerte aanvragen">Demander un devis</a>
+
+<a class="btn" href="tel:+32491170798">📞 Appeler</a>
+<a class="btn" href="https://wa.me/32491170798" target="_blank">WhatsApp</a>
 </div>
 
 <section id="services">
-<h2>Nos services</h2>
+<div class="intro">
+<h2 data-fr="Nos services" data-nl="Onze diensten">Nos services</h2>
+<p data-fr="Des solutions adaptées à votre habitation."
+data-nl="Oplossingen op maat van uw woning.">
+Des solutions adaptées à votre habitation.
+</p>
+</div>
+
 <div class="services">
-<div class="item"><h3>Plomberie</h3><p>Travaux et installations de plomberie.</p></div>
-<div class="item"><h3>Dépannage</h3><p>Recherche et résolution de problèmes de plomberie.</p></div>
-<div class="item"><h3>Chauffage</h3><p>Services et interventions de chauffage.</p></div>
-<div class="item"><h3>Sanitaires</h3><p>Installation et travaux sanitaires.</p></div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1607472586893-edb57bdc0e39?w=800" alt="Plomberie">
+<h3 data-fr="Plomberie" data-nl="Loodgieterij">Plomberie</h3>
+<p data-fr="Installation, réparation et entretien de vos équipements sanitaires."
+data-nl="Installatie, herstelling en onderhoud van sanitair.">
+Installation, réparation et entretien de vos équipements sanitaires.
+</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1585704032915-c3400ca199e7?w=800" alt="Chauffage">
+<h3 data-fr="Chauffage" data-nl="Verwarming">Chauffage</h3>
+<p data-fr="Installation et entretien de vos systèmes de chauffage."
+data-nl="Installatie en onderhoud van uw verwarmingssystemen.">
+Installation et entretien de vos systèmes de chauffage.
+</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1621905251918-48416bd8575a?w=800" alt="Dépannage">
+<h3 data-fr="Dépannage" data-nl="Herstellingen">Dépannage</h3>
+<p data-fr="Intervention pour vos problèmes de plomberie et vos fuites."
+data-nl="Hulp bij loodgieterproblemen en waterlekken.">
+Intervention pour vos problèmes de plomberie et vos fuites.
+</p>
+</div>
+
 </div>
 </section>
 
-<section id="zones">
-<h2>Nos zones d'intervention</h2>
-<p>Anderlecht, Forest, Bruxelles-Ville, Uccle, Saint-Gilles, Molenbeek, Ixelles, Evere, Dilbeek, Drogenbos, Vilvoorde et Zaventem.</p>
+<section class="zones" id="zones">
+<h2 data-fr="Zones d'intervention" data-nl="Werkgebied">
+Zones d'intervention
+</h2>
+<p>
+Bruxelles – Anderlecht – Schaerbeek – Ixelles – Uccle –
+Forest – Molenbeek – Saint-Gilles – Jette et environs.
+</p>
 </section>
 
-<section id="contact">
-<h2>Contactez ASHI Plomberie</h2>
-<p>Besoin d'un plombier à Bruxelles ? Contactez-nous pour discuter de votre demande.</p>
-<p>Téléphone : à compléter</p>
-<p>Email : à compléter</p>
-</section>
+<section class="contact" id="contact">
+<h2 data-fr="Demandez votre devis" data-nl="Vraag uw offerte aan">
+Demandez votre devis
+</h2>
 
-<section lang="nl">
-<h2>ASHI Loodgieterij – Brussel en omgeving</h2>
-<p>ASHI biedt loodgieters- en verwarmingsdiensten in Anderlecht, Vorst, Brussel, Ukkel, Sint-Gillis, Molenbeek, Elsene, Evere, Dilbeek, Drogenbos, Vilvoorde en Zaventem.</p>
+<p data-fr="Remplissez le formulaire et envoyez votre demande directement sur WhatsApp."
+data-nl="Vul het formulier in en verstuur uw aanvraag rechtstreeks via WhatsApp.">
+Remplissez le formulaire et envoyez votre demande directement sur WhatsApp.
+</p>
+
+<form onsubmit="sendWhatsApp(event)">
+
+<label data-fr="Votre nom" data-nl="Uw naam">Votre nom</label>
+<input id="name" required placeholder="Nom / Naam">
+
+<label data-fr="Téléphone" data-nl="Telefoon">Téléphone</label>
+<input id="phone" type="tel" required placeholder="Votre numéro">
+
+<label data-fr="Votre service" data-nl="Uw dienst">Votre service</label>
+<select id="service">
+<option>Plomberie / Loodgieterij</option>
+<option>Chauffage / Verwarming</option>
+<option>Dépannage / Herstelling</option>
+<option>Autre / Andere</option>
+</select>
+
+<label data-fr="Votre message" data-nl="Uw bericht">Votre message</label>
+<textarea id="message" required placeholder="Décrivez votre demande..."></textarea>
+
+<button class="btn" type="submit"
+data-fr="Envoyer sur WhatsApp"
+data-nl="Versturen via WhatsApp">
+Envoyer sur WhatsApp
+</button>
+
+<a class="btn" href="mailto:ashplombier@gmail.com">
+✉️ Email
+</a>
+
+</form>
+
+<div style="text-align:center">
+<p>ASHI PLOMBERIE</p>
+<p>📞 +32 491 17 07 98</p>
+<p>✉️ ashplombier@gmail.com</p>
+</div>
+
 </section>
 
 <footer>
-ASHI Plomberie – Bruxelles, Belgique
+<strong>ASHI PLOMBERIE</strong>
+<p>Bruxelles et environs | Plomberie & Chauffage</p>
+<p>©️ 2026 ASHI PLOMBERIE</p>
 </footer>
+
+<a class="floating" href="https://wa.me/32491170798" target="_blank">
+WhatsApp
+</a>
+
+<script>
+let currentLang="fr";
+
+function switchLang(){
+currentLang=currentLang==="fr"?"nl":"fr";
+document.documentElement.lang=currentLang;
+
+document.querySelectorAll("[data-fr]").forEach(el=>{
+el.textContent=el.getAttribute("data-"+currentLang);
+});
+}
+
+function sendWhatsApp(e){
+e.preventDefault();
+
+const name=document.getElementById("name").value;
+const phone=document.getElementById("phone").value;
+const service=document.getElementById("service").value;
+const message=document.getElementById("message").value;
+
+const text=
+"Bonjour ASHI PLOMBERIE\n"+
+"Nom: "+name+"\n"+
+"Téléphone: "+phone+"\n"+
+"Service: "+service+"\n"+
+"Message: "+message;
+
+window.open(
+"https://wa.me/32491170798?text="+encodeURIComponent(text),
+"_blank"
+);
+}
+</script>
+
 </body>
 </html>
